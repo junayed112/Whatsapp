@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn compile:*)",
+      "Bash(JAVA_HOME=\"/c/Program Files/Java/jdk-21\" \"/c/Users/junay/.m2/wrapper/dists/apache-maven-3.9.11-bin/6mqf5t809d9geo83kj4ttckcbc/apache-maven-3.9.11/bin/mvn\" spring-boot:run -f \"E:/Whatsapp/backend/java/pom.xml\")"
+    ]
+  }
+}

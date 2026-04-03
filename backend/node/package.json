@@ -1,0 +1,15 @@
+{
+  "name": "whatsapp-node",
+  "version": "0.0.1",
+  "description": "WhatsApp Clone - Node.js Real-time WebSocket Service",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "lint": "eslint src/"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
